@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxury Watch Showroom</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+
+<header class="main-header">
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="#">Watches</a>
+        <a href="imp.html">About</a>
+        <a href="# Contact Us">Contact</a>
+    </nav>
+    <header>
+        <h1>⌚ Luxury Watch Showroom</h1>
+    </header>
+    <div class="header-right">
+        <input type="text" placeholder="Search watches...">
+        <button class="shop-btn"> <a href="#Watches">Shop Now</a></button>
+    </div>
+</header>
+<video src="Rolex Day-Date – Decorative stone dials.mp4" width="100%" autoplay="" muted="" loop=""></video>
+<div class="ba">
+    <h1 style="margin-left: 45%;">Watches</h1>
+</div>
+
+<div class="watch-container">
+    <!-- Watch 1 -->
+    <div class="watch-card">
+        <img src="img/3227SM02_1.jpg" alt="Watch 1">
+        <h2>Rolex Classic</h2>
+        <p>Price: ₹1,04,000</p>
+        <button onclick="orderNow('Rolex Classic')">Order</button>
+    </div>
+
+    <!-- Watch 2 -->
+    <div class="watch-card">
+        <img src="img/3286KM01_1.webp" alt="Watch 2">
+        <h2>Fastrack</h2>
+        <p>Price: ₹89,000</p>
+        <button onclick="orderNow('Omega Seamaster')">Order</button>
+    </div>
+    <div class="watch-card">
+        <img src="img/3303SL01_1.webp" alt="Watch 1">
+        <h2>Fastrack</h2>
+        <p>Price: ₹9,25,000</p>
+        <button onclick="orderNow('Rolex Classic')">Order</button>
+    </div>
+
+    <!-- Watch 2 -->
+    <div class="watch-card">
+        <img src="img/3315KM01_1.webp" alt="Watch 2">
+        <h2>Seamaster</h2>
+        <p>Price: ₹80,000</p>
+        <button onclick="orderNow('Omega Seamaster')">Order</button>
+    </div>
+    <div class="watch-card">
+        <img src="img/68042WM01_1.jpg" alt="Watch 1">
+        <h2>Fastrack</h2>
+        <p>Price: ₹1,20,000</p>
+        <button onclick="orderNow('Rolex Classic')">Order</button>
+    </div>
+
+    <!-- Watch 2 -->
+    <div class="watch-card">
+        <img src="img/images (1).jpeg" alt="Watch 2">
+        <h2>Omega</h2>
+        <p>Price: ₹95,000</p>
+        <button onclick="orderNow('Omega Seamaster')">Order</button>
+    </div>
+    <div class="watch-card">
+        <img src="img/images (2).jpeg" alt="Watch 1">
+        <h2>Classic</h2>
+        <p>Price: ₹2,25,000</p>
+        <button onclick="orderNow('Rolex Classic')">Order</button>
+    </div>
+
+    <!-- Watch 2 -->
+    <div class="watch-card">
+        <img src="img/images (3).jpeg" alt="Watch 2">
+        <h2>Omega Seamaster</h2>
+        <p>Price: ₹89,000</p>
+        <button onclick="orderNow('Omega Seamaster')">Order</button>
+    </div>
+    <div class="watch-card">
+        <img src="img/images (4).jpeg" alt="Watch 1">
+        <h2>Classic Rx</h2>
+        <p>Price: ₹1,50,000</p>
+        <button onclick="orderNow('Rolex Classic')">Order</button>
+    </div>
+
+    <!-- Watch 2 -->
+    <div class="watch-card">
+        <img src="img/images.jpeg" alt="Watch 2">
+        <h2>Seamaster</h2>
+        <p>Price: ₹95,000</p>
+        <button onclick="orderNow('Omega Seamaster')">Order</button>
+    </div>
+
+    <!-- Add more watches here -->
+</div>
+
+<section class="services-container">
+    <div class="service-card">
+        <h2>Battery Replacement</h2>
+        <p>Fast & reliable battery replacements using original parts.</p>
+        <button onclick="inquire('Battery Replacement')">Inquire</button>
+    </div>
+
+    <div class="service-card">
+        <h2>Strap Change</h2>
+        <p>Premium leather, metal, or silicon straps available.</p>
+        <button onclick="inquire('Strap Change')">Inquire</button>
+    </div>
+
+    <div class="service-card">
+        <h2>Waterproof Testing</h2>
+        <p>Ensure your watch is fully sealed and waterproofed.</p>
+        <button onclick="inquire('Waterproof Testing')">Inquire</button>
+    </div>
+
+    <div class="service-card">
+        <h2>Complete Servicing</h2>
+        <p>Full movement cleaning, oiling, polishing and testing.</p>
+        <button onclick="inquire('Complete Servicing')">Inquire</button>
+    </div>
+</section>
+
+<footer class="main-footer">
+    <p>&copy; 2025 LuxTime Watches. All rights reserved.</p>
+</footer>
+
+<script>
+    function inquire(serviceName) {
+        alert("Thank you! We have received your interest in: " + serviceName);
+    }
+</script>
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-column">
+            <h3>LuxTime Watches</h3>
+            <p>Timeless designs, modern technology.<br>Premium quality watches for every style.</p>
+        </div>
+
+        <div class="footer-column">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html">Watches</a></li>
+                <li><a href="imp.html">About</a></li>
+                <li><a href="#Contact Us">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Contact Us</h4>
+            <p>Email: info@luxtime.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Location: Mumbai, India</p>
+        </div>
+
+        <div class="footer-column">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-instagram"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        &copy; 2025 LuxTime Watches. All rights reserved.
+    </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>

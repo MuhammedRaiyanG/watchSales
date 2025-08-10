@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank You</title>
+    <link rel="stylesheet" href="stylee.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background Video -->
+    <video autoplay muted loop class="bg-video">
+        <source src="Rolex Day-Date – Decorative stone dials.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- Overlay -->
+    <div class="overlay"></div>
+
+    <!-- Thank You Message -->
+    <div class="thankyou-box">
+        <h1 class="animated">🎉 Thank You!</h1>
+        <p>Your order has been placed successfully.</p>
+        <a href="index.html" class="home-btn">Back to Home</a>
+    </div>
+
+    <!-- Optional Auto Redirect -->
+    <script>
+        // Redirect to homepage after 8 seconds
+        setTimeout(() => {
+            window.location.href = "index.html";
+        }, 8000);
+    </script>
+
+</body>
+
+</html>
